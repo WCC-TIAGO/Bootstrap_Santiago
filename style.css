@@ -1,0 +1,38 @@
+/****** Nav Bar ********/
+
+/* Logo styles */
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Ganti warna background navbar */
+.navbar {
+  background-color: #4281f5 !important; 
+}
+
+/* Ganti warna teks link navbar */
+.navbar .nav-link,
+.navbar-brand {
+  color: #ffffff !important;
+}
+
+.navbar .nav-link:hover {
+  color: #d1d3e2 !important;
+}
+
+/****** Nav Bar ********/
+
+/****** Footer *********/
+
+footer {
+    background-color: #4281f5;
+    color: #fff;
+    padding: 3rem 0;
+  }
+
+  .social-icons a {
+    font-size: 1.25rem;
+  }
+
+/****** Footer *********/  
